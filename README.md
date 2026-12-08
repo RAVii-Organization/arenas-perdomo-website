@@ -11,3 +11,5 @@ Statische Website. Kein Build nötig.
 
 ## Aktualisieren
 Geänderte Dateien ins GitHub-Repo hochladen. Vercel veröffentlicht automatisch.
+
+<!-- deploy test 2026-12-08 -->
